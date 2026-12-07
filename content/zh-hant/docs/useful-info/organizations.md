@@ -5,7 +5,6 @@ title: 公益組織
 ## 跨性別資源中心
 
 <https://www.tgr.org.hk>
-
 [臉書專頁](https://www.facebook.com/tgrNews/)
 
 跨性別資源中心（Transgender Resource Center）簡稱 TGR，成立於 2008 年 7 月 1 日，致力於推動香港及中國內地的跨性別運動，以教育為基礎出發，為社會人士及跨性別社群提供資訊及資源，幫助社會了解及加深認識跨性別議題，及讓跨性別人士得到應有之協助及權益。
@@ -18,4 +17,8 @@ TGR 早於註冊為社團以前，已一直積極參與香港各間大學院於�
 
 <https://www.istscare.org>
 
-<https://trnt.lgbt>
+## 跨元發展聯盟
+
+跨元發展聯盟（Diversity Development Alliance）公告成立於2026年，目標使每一種成為都有同行的力量，提供值得信賴的交流平台，並串連各界資源以打造強大支持網路。
+
+<https://alliance.kiriyo.link>
